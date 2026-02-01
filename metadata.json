@@ -1,0 +1,6 @@
+
+{
+  "name": "Buggs Terminal",
+  "description": "A minimalist, hyper-realistic terminal-themed AI assistant powered by Gemini 3. Pure command-line interface with no fluff.",
+  "requestFramePermissions": []
+}
